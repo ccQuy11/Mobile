@@ -1,0 +1,1 @@
+Hi just my readme. If you want to see mobile, click this: https://app.notion.com/p/Mobile-3ebf9fa267b180c89230d5c8b90edddd?source=copy_link
